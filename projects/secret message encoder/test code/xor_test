@@ -1,0 +1,16 @@
+message = input("enter message ")
+
+key = 10
+
+
+encoded = ""
+
+
+
+
+
+for character in message:
+    new_character = chr(ord(character) ^ key)
+    encoded = encoded + new_character
+
+print("encoded message:", encoded)
