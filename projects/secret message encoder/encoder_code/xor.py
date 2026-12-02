@@ -1,14 +1,11 @@
 import random
 
-message = input("enter a message to encode: ")
+class xorcipher:
+    def encode(self, message, key):
+        encoded = ""
 
-key = random.randint(1, 255)
+        for character in message:
+            new_character = chr(ord(character) ^ key)
+            encoded = encoded + new_character
 
-encoded = ""
-
-for character in message:
-    new_character = chr(ord(character) ^ key)
-    encoded = encoded + new_character
-
-print("encoded message:", encoded)
-print("key:", key)
+        return encoded, key

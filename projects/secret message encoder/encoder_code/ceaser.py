@@ -1,28 +1,25 @@
-
 import random
 
-message = input("enter a message to encode: ")
+class caesarcipher:
+    def encode(self, message):
 
-key = random.randint(1, 25)
+        encoded = ""
 
-encoded = ""
+        alphabet = "abcdefghijklmnopqrstuvwxyz"
+        alphabet_upper = alphabet.upper()
 
-alphabet = "abcdefghijklmnopqrstuvwxyz"
-alphabet_upper = alphabet.upper()
+        for letter in message:
+            if letter in alphabet:
+                position = alphabet.index(letter)
+                new_position = (position + key) % 26
+                encoded = encoded + alphabet[new_position]
 
-for letter in message:
-    if letter in alphabet:
-        position = alphabet.index(letter)
-        new_position = (position + key) % 26
-        encoded = encoded + alphabet[new_position]
+            elif letter in alphabet_upper:
+                position = alphabet_upper.index(letter)
+                new_position = (position + key) % 26
+                encoded = encoded + alphabet_upper[new_position]
 
-    elif letter in alphabet_upper:
-        position = alphabet_upper.index(letter)
-        new_position = (position + key) % 26
-        encoded = encoded + alphabet_upper[new_position]
+            else:
+                encoded = encoded + letter
 
-    else:
-        encoded = encoded + letter
-
-print("encoded message:", encoded)
-print("ey:", key)
+        return encoded, key
