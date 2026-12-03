@@ -1,7 +1,7 @@
 import random
 
-class caesarcipher:
-    def encode(self, message):
+class ceasercipher:
+    def encode(self, message, key):
 
         encoded = ""
 

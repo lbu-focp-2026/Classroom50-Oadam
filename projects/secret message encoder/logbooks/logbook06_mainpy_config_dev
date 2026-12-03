@@ -1,0 +1,15 @@
+The final development in the project will be the main.py file that pulls the logic files for the ciphers together, aswell as the JSON file that contains information for key generation.
+key generation will only be for xor and ceaser, as it seems more appropriate for vigenere to allow custom keys. 
+
+the main.py will, to begin with, not work. as it is missing both key generation for xor and ceaser but also a cipher to encrypt. this is okay though, as we can test it works as intended without actually giving it the required arguments yet, and without going into command line.
+
+![VS terminal output for running main.py](image.png)
+
+as seen in this image above, despite the error, main.py is infact recognising the three types of cipher. ceaser, vigenere and xor. the fact that the only errors VS code will show me (both as terminal syntax errors and within the code editor) are missing keys and missing argument for cipher, means that its working fine. the next step is developing the config file then adding key generation. 
+
+right now the only imports in main.py (aside from the cipher files) is import argparse. we'll need to import json and random for this to work. 
+
+the JSON config will containt the minimum and maximum numbers for the xor and ceaser ciphers. this way, if you wanted to use a higher key you would simply change the values in the config. this makes the encoder easier to customise, as all you would need is notepad.
+
+research: https://docs.python.org/3/tutorial/inputoutput.html?utm_source=chatgpt.com#
+
