@@ -1,0 +1,6 @@
+This project is a secrete message encoder, and should run on your command line.
+please note that special characters and numbers will be left as is in your secret message
+
+to use the encoder, navigate to the location storing the encoder_code folder and type:
+
+python main.py [cipher of your choice, ceaser, vigenere or xor]

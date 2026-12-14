@@ -1,0 +1,7 @@
+XOR cipher draft one will be done in a test file, similarly to vigenere, as i have found creating a simple version in a seperate folder before upgrading seperately to be most comfortable.
+looking on stack overflow (https://stackoverflow.com/questions/15193927/what-do-these-operators-mean), there is a build in XOR function using the ^ character. ill reuse ord() to convert the characters of the inputed message into its unicode value, perform the ^ function, then use chr() to convert it back into a character. i can do this in one line using brackets: chr(ord(character) ^ key)
+
+
+after the first draft, the next step is simply adding random key generation and output, once again using random.randit(), im also going to cap this at 225, though this might change later in development. so far, the xor cipher is by far the most simple, and doesent require much programming time. this time ill go straight to testing it in command line, rather than in terminal, since both is redundant. 
+
+![XOR command line test](image.png)

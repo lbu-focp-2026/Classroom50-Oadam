@@ -1,0 +1,12 @@
+before beginning the centralisation of my code towards main.py, all 3 sub-files for the cipher code should be coverted into OOP classes and functions. this should be a ver simple change, and ill also cut and paste the key generation logic for each into my config file, it wont be structured at all but that can be done later.
+during my A levels i created a much larger project, including a similar layout, where a i proficiently learned how to connect multiple logic files to one main file. this is what ill be working off of for reference.
+
+![screenshot of older project folder](<Desktop Screenshot 2026.12.02 - 13.33.10.08.png>)
+
+as shown in this image, my older project had much more to work with, including images. 
+
+![A level project main code file](image.png)
+
+and the main file included the class's of the called upon logic, calling upon the filename and then the class. (excuse the poor naming conventions in the screenshot)
+
+For now, the code is within classes, but no longer works. this is because i have removed key generation from ceaser and xor, aswell as key input from vigenere. ive also removed all print statements, as these will be handled in main.py. each file has had the encoding logic added to the method def encode.

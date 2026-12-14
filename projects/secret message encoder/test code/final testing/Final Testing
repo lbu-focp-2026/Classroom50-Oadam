@@ -1,0 +1,87 @@
+Within this final testing file, the structuer will be:
+
+(example)
+
+ceaser
+
+1. normal test
+
+- screenshot including test wihtin cmd aswell as a website used to check that the outputs are valid when cipher is reversed -
+
+
+2. erroneous test
+
+- same again - 
+
+3. extreme test
+
+-same again-
+
+4. invalid test
+
+-same again-
+
+note that boundary testing isnt possible when the keys generate randomly rather than user inputted
+
+testing
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+#ceaser#
+
+##normal test##
+
+![ceaser normal test](image.png)
+
+##erroneous##
+
+![ceaesr erroneous test](image.png)
+
+this test reveals my code doesent have any error checking for if the user enters just numbers. originally i allowed numbers to simply be preserved within the message and didnt account for the idea the user could enter JUST numbers and therefore create a redundancy in the code. for now i will allow the usage of numbers in ceaser and xor, though this is something to be considered as a future improvement to my error checking.
+
+##extreme##
+
+(input will be a large sum of text)
+
+![ceaser ectreme testing](image-1.png)
+
+##invalid##
+
+![ceaser invalid test, FAIL](image.png)
+
+
+#xor#
+
+##normal##
+
+![xor normal test](image.png)
+
+##erroneous##
+
+![xor erroneous test](image.png)
+
+##extreme##
+
+![xor erroneous test](image.png)
+
+##invalid##
+
+![xor invalid test FAIL](image-1.png)
+
+#vigenere#
+
+##normal##
+
+![vigenere normal test](image-2.png)
+
+##erroneous##
+
+![vigenere erroneous test](image.png)
+
+##extreme##
+
+![vigenere extreme test](image.png)
+
+##invalid##
+
+![vigenere invalid test](image.png)

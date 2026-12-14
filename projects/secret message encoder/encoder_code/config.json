@@ -1,0 +1,11 @@
+{
+    "ceaser": {
+        "min_key": 1,
+        "max_key": 50
+    },
+
+    "xor": {
+        "min_key": 1,
+        "max_key": 255
+    }
+}
